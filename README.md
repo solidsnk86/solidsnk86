@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El hombre está condenado a ser libre."*
+> *"El hombre nunca sabe de lo que es capaz hasta que lo intenta."*
 >
-> **— Jean-Paul Sartre**
+> **— Charles Dickens**
 
 </div>
 
