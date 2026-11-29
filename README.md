@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"No existe el fracaso definitivo, solo existe la falta de intentos."*
+> *"El hombre está condenado a ser libre."*
 >
-> **— Bob Ross**
+> **— Jean-Paul Sartre**
 
 </div>
 
