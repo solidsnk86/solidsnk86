@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La paciencia es la fortaleza del débil y la impaciencia la debilidad del fuerte."*
+> *"No existe el fracaso definitivo, solo existe la falta de intentos."*
 >
-> **— Immanuel Kant**
+> **— Bob Ross**
 
 </div>
 
