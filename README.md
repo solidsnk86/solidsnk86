@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La simplicidad es la máxima sofisticación."*
+> *"La injusticia en cualquier parte es una amenaza a la justicia en todas partes."*
 >
-> **— Leonardo da Vinci**
+> **— Martin Luther King Jr.**
 
 </div>
 
