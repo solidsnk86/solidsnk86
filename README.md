@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La injusticia en cualquier parte es una amenaza a la justicia en todas partes."*
+> *"Tú eres el único responsable de tu propia felicidad."*
 >
-> **— Martin Luther King Jr.**
+> **— Steve Maraboli**
 
 </div>
 
