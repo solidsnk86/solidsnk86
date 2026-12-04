@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La pasión no admite medias tintas."*
+> *"La mejor inversión es en ti mismo."*
 >
-> **— Antonio Gala**
+> **— Warren Buffett**
 
 </div>
 
