@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La mejor inversión es en ti mismo."*
+> *"El coraje no siempre ruge; a veces es la voz baja al final del día que dice: mañana lo intentaré de nuevo."*
 >
-> **— Warren Buffett**
+> **— Mary Anne Radmacher**
 
 </div>
 
@@ -119,7 +119,7 @@ https://gabrielcalcagni.vercel.app
 
 | Métrica | Valor |
 |:--|--:|
-| Usuarios que no me siguen | **5** |
+| Usuarios que no me siguen | **6** |
 
 <div align="left" style="display: grid; grid-template-columns: repeat(auto-fill, minamax(45px, 1fr));">
 
@@ -133,6 +133,10 @@ https://gabrielcalcagni.vercel.app
 
   <a href="https://github.com/goncy" title="goncy">
     <img width="45" height="45" src="https://avatars.githubusercontent.com/u/6494462?v=4" alt="Avatar de goncy" />
+  </a>
+
+  <a href="https://github.com/laulys" title="laulys">
+    <img width="45" height="45" src="https://avatars.githubusercontent.com/u/187386385?v=4" alt="Avatar de laulys" />
   </a>
 
   <a href="https://github.com/midudev" title="midudev">
