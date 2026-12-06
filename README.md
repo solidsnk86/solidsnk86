@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La verdad suele caminar descalza."*
+> *"La vida es el arte de encontrar sentido."*
 >
-> **— Eduardo Galeano**
+> **— Antonio Gala**
 
 </div>
 
