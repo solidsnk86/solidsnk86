@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La vida es el arte de encontrar sentido."*
+> *"No se puede pisar dos veces el mismo río."*
 >
-> **— Antonio Gala**
+> **— Heráclito**
 
 </div>
 
