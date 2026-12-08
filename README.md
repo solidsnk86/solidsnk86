@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"Los que no recuerdan el pasado están condenados a repetirlo."*
+> *"Hoy es el primer día del resto de tu vida."*
 >
-> **— George Santayana**
+> **— Charles Dederich**
 
 </div>
 
