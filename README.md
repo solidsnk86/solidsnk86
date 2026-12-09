@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La utopía sirve para caminar."*
+> *"La mente es como un paracaídas: solo funciona si se abre."*
 >
-> **— Eduardo Galeano**
+> **— Albert Einstein**
 
 </div>
 
