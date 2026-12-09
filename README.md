@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La mente es como un paracaídas: solo funciona si se abre."*
+> *"No heredamos la tierra de nuestros antepasados, la tomamos prestada de nuestros hijos."*
 >
-> **— Albert Einstein**
+> **— Proverbio indígena**
 
 </div>
 
