@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"No heredamos la tierra de nuestros antepasados, la tomamos prestada de nuestros hijos."*
+> *"No se puede pisar dos veces el mismo río."*
 >
-> **— Proverbio indígena**
+> **— Heráclito**
 
 </div>
 
