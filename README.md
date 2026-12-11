@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"No se puede pisar dos veces el mismo río."*
+> *"La única forma de hacer un trabajo excelente es amar lo que haces."*
 >
-> **— Heráclito**
+> **— Steve Jobs**
 
 </div>
 
