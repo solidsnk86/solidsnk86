@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El conocimiento es poder."*
+> *"La ley es expresión de la voluntad general."*
 >
-> **— Francis Bacon**
+> **— Jean-Jacques Rousseau**
 
 </div>
 
