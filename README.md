@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La ley es expresión de la voluntad general."*
+> *"La paz es el fin que persigue el derecho."*
 >
-> **— Jean-Jacques Rousseau**
+> **— Hans Kelsen**
 
 </div>
 
@@ -119,9 +119,13 @@ https://gabrielcalcagni.vercel.app
 
 | Métrica | Valor |
 |:--|--:|
-| Usuarios que no me siguen | **5** |
+| Usuarios que no me siguen | **6** |
 
 <div align="left" style="display: grid; grid-template-columns: repeat(auto-fill, minamax(45px, 1fr));">
+
+  <a href="https://github.com/CharGrnmn" title="CharGrnmn">
+    <img width="45" height="45" src="https://avatars.githubusercontent.com/u/8540141?v=4" alt="Avatar de CharGrnmn" />
+  </a>
 
   <a href="https://github.com/Stremio" title="Stremio">
     <img width="45" height="45" src="https://avatars.githubusercontent.com/u/13152917?v=4" alt="Avatar de Stremio" />
