@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La división del trabajo permite que pocos decidan."*
+> *"Nunca es demasiado tarde para ser lo que podrías haber sido."*
 >
-> **— Eduardo Galeano**
+> **— George Eliot**
 
 </div>
 
