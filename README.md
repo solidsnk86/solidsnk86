@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La historia es un incesante volver a empezar."*
+> *"El tiempo es el bien más valioso que posees."*
 >
-> **— Tucídides**
+> **— Jim Rohn**
 
 </div>
 
