@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La amistad duplica las alegrías y divide las angustias por la mitad."*
+> *"La justicia es una virtud que consiste en dar a cada uno lo suyo."*
 >
-> **— Francis Bacon**
+> **— Tomás de Aquino**
 
 </div>
 
