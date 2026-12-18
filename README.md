@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El amor consuela como el resplandor del sol después de la lluvia."*
+> *"La amistad duplica las alegrías y divide las angustias por la mitad."*
 >
-> **— William Shakespeare**
+> **— Francis Bacon**
 
 </div>
 
@@ -119,7 +119,7 @@ https://gabrielcalcagni.vercel.app
 
 | Métrica | Valor |
 |:--|--:|
-| Usuarios que no me siguen | **6** |
+| Usuarios que no me siguen | **7** |
 
 <div align="left" style="display: grid; grid-template-columns: repeat(auto-fill, minamax(45px, 1fr));">
 
@@ -137,6 +137,10 @@ https://gabrielcalcagni.vercel.app
 
   <a href="https://github.com/goncy" title="goncy">
     <img width="45" height="45" src="https://avatars.githubusercontent.com/u/6494462?v=4" alt="Avatar de goncy" />
+  </a>
+
+  <a href="https://github.com/lucas-dickey" title="lucas-dickey">
+    <img width="45" height="45" src="https://avatars.githubusercontent.com/u/153958102?v=4" alt="Avatar de lucas-dickey" />
   </a>
 
   <a href="https://github.com/midudev" title="midudev">
