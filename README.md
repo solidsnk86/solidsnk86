@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La justicia es una virtud que consiste en dar a cada uno lo suyo."*
+> *"La creatividad es inteligencia divirtiéndose."*
 >
-> **— Tomás de Aquino**
+> **— Albert Einstein**
 
 </div>
 
