@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El tiempo es el bien más valioso que posees."*
+> *"El amor consuela como el resplandor del sol después de la lluvia."*
 >
-> **— Jim Rohn**
+> **— William Shakespeare**
 
 </div>
 
@@ -65,7 +65,7 @@ También incluye una aplicación de escritorio para automatizar la configuració
   </a>
   
   <p>
-    <sub>Better Call Dante — Septiembre 04, 2026 — hace 3 meses</sub>
+    <sub>Better Call Dante — Septiembre 04, 2026 — hace 4 meses</sub>
   </p>
 
   <a href="http://better-call-dante-2.vercel.app/" target="_blank" rel="noopener noreferrer">
