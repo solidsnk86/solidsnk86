@@ -101,7 +101,7 @@
      />
     </g>
         <text class="value">Total</text>
-        <text x="20" y="24" class="featured-text" fill="#999">6869</text>
+        <text x="20" y="24" class="featured-text" fill="#999">6861</text>
     </g>
   </g>
 
@@ -122,12 +122,12 @@
     
     <g transform="translate(10, 135)">
       <text class="title">Seguidores</text>
-      <text x="0" y="25" class="value">346</text>
+      <text x="0" y="25" class="value">345</text>
     </g>
     
     <g transform="translate(10, 185)">
       <text class="title">Siguiendo</text>
-      <text x="0" y="25" class="value">248</text>
+      <text x="0" y="25" class="value">247</text>
     </g>
     
     <g transform="translate(10, 235)">
