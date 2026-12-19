@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"Puedes resistir el cambio, pero no puedes detenerlo."*
+> *"El hombre sabio no acumula tesoros. Cuanto más da a los demás, más tiene para sí."*
 >
-> **— Andy Warhol**
+> **— Lao Tse**
 
 </div>
 
