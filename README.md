@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"Un amigo es aquel que llega cuando todos se han ido."*
+> *"Somos lo que hacemos para cambiar lo que somos."*
 >
-> **— Walter Winchell**
+> **— Eduardo Galeano**
 
 </div>
 
