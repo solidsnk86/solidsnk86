@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"Las mentes grandes discuten ideas. Las mentes promedio discuten eventos. Las mentes pequeñas discuten gente."*
+> *"La pasión no admite medias tintas."*
 >
-> **— Eleanor Roosevelt**
+> **— Antonio Gala**
 
 </div>
 
