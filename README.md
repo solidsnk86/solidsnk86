@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El éxito es ir de fracaso a fracaso sin perder el entusiasmo."*
+> *"El amor es la poesía de los sentidos."*
 >
-> **— Winston Churchill**
+> **— Honoré de Balzac**
 
 </div>
 
