@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El amor es la poesía de los sentidos."*
+> *"Las mentes grandes discuten ideas. Las mentes promedio discuten eventos. Las mentes pequeñas discuten gente."*
 >
-> **— Honoré de Balzac**
+> **— Eleanor Roosevelt**
 
 </div>
 
