@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La pasión no admite medias tintas."*
+> *"El éxito es el resultado de la preparación, la oportunidad y la acción."*
 >
-> **— Antonio Gala**
+> **— Colin Powell**
 
 </div>
 
