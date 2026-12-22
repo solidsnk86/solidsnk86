@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"Es mejor sufrir una injusticia que cometerla."*
+> *"La realidad desafía las palabras."*
 >
-> **— Sócrates**
+> **— Eduardo Galeano**
 
 </div>
 
