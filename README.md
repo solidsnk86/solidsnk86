@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La libertad comienza donde termina la ignorancia."*
+> *"La vida es la que pasa mientras estás haciendo otros planes."*
 >
-> **— Victor Hugo**
+> **— John Lennon**
 
 </div>
 
