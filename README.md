@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La realidad desafía las palabras."*
+> *"La libertad comienza donde termina la ignorancia."*
 >
-> **— Eduardo Galeano**
+> **— Victor Hugo**
 
 </div>
 
@@ -119,7 +119,7 @@ https://gabrielcalcagni.vercel.app
 
 | Métrica | Valor |
 |:--|--:|
-| Usuarios que no me siguen | **7** |
+| Usuarios que no me siguen | **8** |
 
 <div align="left" style="display: grid; grid-template-columns: repeat(auto-fill, minamax(45px, 1fr));">
 
@@ -145,6 +145,10 @@ https://gabrielcalcagni.vercel.app
 
   <a href="https://github.com/midudev" title="midudev">
     <img width="45" height="45" src="https://avatars.githubusercontent.com/u/1561955?v=4" alt="Avatar de midudev" />
+  </a>
+
+  <a href="https://github.com/mustafacagri" title="mustafacagri">
+    <img width="45" height="45" src="https://avatars.githubusercontent.com/u/7488394?v=4" alt="Avatar de mustafacagri" />
   </a>
 
   <a href="https://github.com/nolimits4web" title="nolimits4web">
