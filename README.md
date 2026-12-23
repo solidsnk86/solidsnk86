@@ -27,7 +27,7 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La libertad también se aprende."*
+> *"La caridad humilla; la solidaridad acompaña."*
 >
 > **— Eduardo Galeano**
 
