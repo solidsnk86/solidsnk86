@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La muerte no es más que un cambio de estado, como el nacimiento."*
+> *"No encuentres la falta, encuentra el remedio."*
 >
-> **— Marco Tulio Cicerón**
+> **— Henry Ford**
 
 </div>
 
