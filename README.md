@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"Nunca es tarde para empezar de nuevo."*
+> *"El mejor espejo es un viejo amigo."*
 >
-> **— C.S. Lewis**
+> **— George Herbert**
 
 </div>
 
