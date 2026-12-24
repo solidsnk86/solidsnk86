@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El mejor espejo es un viejo amigo."*
+> *"El conocimiento es poder."*
 >
-> **— George Herbert**
+> **— Francis Bacon**
 
 </div>
 
