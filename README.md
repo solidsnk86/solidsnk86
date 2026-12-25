@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El conocimiento es poder."*
+> *"La injusticia en cualquier parte es una amenaza a la justicia en todas partes."*
 >
-> **— Francis Bacon**
+> **— Martin Luther King Jr.**
 
 </div>
 
@@ -119,7 +119,7 @@ https://gabrielcalcagni.vercel.app
 
 | Métrica | Valor |
 |:--|--:|
-| Usuarios que no me siguen | **8** |
+| Usuarios que no me siguen | **9** |
 
 <div align="left" style="display: grid; grid-template-columns: repeat(auto-fill, minamax(45px, 1fr));">
 
@@ -137,6 +137,10 @@ https://gabrielcalcagni.vercel.app
 
   <a href="https://github.com/goncy" title="goncy">
     <img width="45" height="45" src="https://avatars.githubusercontent.com/u/6494462?v=4" alt="Avatar de goncy" />
+  </a>
+
+  <a href="https://github.com/luauminati" title="luauminati">
+    <img width="45" height="45" src="https://avatars.githubusercontent.com/u/125568681?v=4" alt="Avatar de luauminati" />
   </a>
 
   <a href="https://github.com/lucas-dickey" title="lucas-dickey">
