@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La injusticia en cualquier parte es una amenaza a la justicia en todas partes."*
+> *"El arte lava del alma el polvo de la vida cotidiana."*
 >
-> **— Martin Luther King Jr.**
+> **— Pablo Picasso**
 
 </div>
 
