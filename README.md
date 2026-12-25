@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El arte lava del alma el polvo de la vida cotidiana."*
+> *"El hombre que se atreve a perder una hora de tiempo no ha descubierto el valor de la vida."*
 >
-> **— Pablo Picasso**
+> **— Charles Darwin**
 
 </div>
 
