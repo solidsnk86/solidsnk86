@@ -27,7 +27,7 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La nostalgia inventa jardines."*
+> *"La ternura también es valentía."*
 >
 > **— Antonio Gala**
 
