@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La pobreza no viene por la disminución de las riquezas, sino por la multiplicación de los deseos."*
+> *"La nostalgia inventa jardines."*
 >
-> **— Platón**
+> **— Antonio Gala**
 
 </div>
 
@@ -143,8 +143,8 @@ https://gabrielcalcagni.vercel.app
     <img width="45" height="45" src="https://avatars.githubusercontent.com/u/125568681?v=4" alt="Avatar de luauminati" />
   </a>
 
-  <a href="https://github.com/lucas-dickey" title="lucas-dickey">
-    <img width="45" height="45" src="https://avatars.githubusercontent.com/u/153958102?v=4" alt="Avatar de lucas-dickey" />
+  <a href="https://github.com/lucas-tempet" title="lucas-tempet">
+    <img width="45" height="45" src="https://avatars.githubusercontent.com/u/153958102?v=4" alt="Avatar de lucas-tempet" />
   </a>
 
   <a href="https://github.com/midudev" title="midudev">
