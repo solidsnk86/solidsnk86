@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La ternura también es valentía."*
+> *"El mundo está patas arriba."*
 >
-> **— Antonio Gala**
+> **— Eduardo Galeano**
 
 </div>
 
