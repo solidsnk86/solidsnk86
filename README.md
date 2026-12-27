@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El mundo está patas arriba."*
+> *"El verdadero sabio es el que siempre desea aprender."*
 >
-> **— Eduardo Galeano**
+> **— Proverbio chino**
 
 </div>
 
@@ -143,10 +143,6 @@ https://gabrielcalcagni.vercel.app
     <img width="45" height="45" src="https://avatars.githubusercontent.com/u/125568681?v=4" alt="Avatar de luauminati" />
   </a>
 
-  <a href="https://github.com/lucas-tempet" title="lucas-tempet">
-    <img width="45" height="45" src="https://avatars.githubusercontent.com/u/153958102?v=4" alt="Avatar de lucas-tempet" />
-  </a>
-
   <a href="https://github.com/midudev" title="midudev">
     <img width="45" height="45" src="https://avatars.githubusercontent.com/u/1561955?v=4" alt="Avatar de midudev" />
   </a>
@@ -157,6 +153,10 @@ https://gabrielcalcagni.vercel.app
 
   <a href="https://github.com/nolimits4web" title="nolimits4web">
     <img width="45" height="45" src="https://avatars.githubusercontent.com/u/999588?v=4" alt="Avatar de nolimits4web" />
+  </a>
+
+  <a href="https://github.com/runtime-iov" title="runtime-iov">
+    <img width="45" height="45" src="https://avatars.githubusercontent.com/u/153958102?v=4" alt="Avatar de runtime-iov" />
   </a>
 
 </div>
