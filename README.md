@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El verdadero éxito es la paz mental."*
+> *"Puedes resistir el cambio, pero no puedes detenerlo."*
 >
-> **— Aristóteles**
+> **— Andy Warhol**
 
 </div>
 
