@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El verdadero sabio es el que siempre desea aprender."*
+> *"El verdadero éxito es la paz mental."*
 >
-> **— Proverbio chino**
+> **— Aristóteles**
 
 </div>
 
