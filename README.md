@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"Puedes resistir el cambio, pero no puedes detenerlo."*
+> *"La envidia es una declaración de inferioridad."*
 >
-> **— Andy Warhol**
+> **— Napoleón Bonaparte**
 
 </div>
 
