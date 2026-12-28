@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La envidia es una declaración de inferioridad."*
+> *"Nunca es demasiado tarde para ser lo que podrías haber sido."*
 >
-> **— Napoleón Bonaparte**
+> **— George Eliot**
 
 </div>
 
