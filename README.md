@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"Nunca es demasiado tarde para ser lo que podrías haber sido."*
+> *"El hombre encuentra a Dios detrás de cada puerta que la ciencia logra abrir."*
 >
-> **— George Eliot**
+> **— Albert Einstein**
 
 </div>
 
