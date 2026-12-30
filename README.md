@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La melancolía tiene perfume antiguo."*
+> *"El verdadero coraje es actuar con miedo, no sin él."*
 >
-> **— Antonio Gala**
+> **— Nelson Mandela**
 
 </div>
 
