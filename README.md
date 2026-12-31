@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La calidad no es un acto, es un hábito."*
+> *"Los límites de mi lenguaje son los límites de mi mundo."*
 >
-> **— Aristóteles**
+> **— Ludwig Wittgenstein**
 
 </div>
 
@@ -119,12 +119,16 @@ https://gabrielcalcagni.vercel.app
 
 | Métrica | Valor |
 |:--|--:|
-| Usuarios que no me siguen | **9** |
+| Usuarios que no me siguen | **10** |
 
 <div align="left" style="display: grid; grid-template-columns: repeat(auto-fill, minamax(45px, 1fr));">
 
   <a href="https://github.com/CharGrnmn" title="CharGrnmn">
     <img width="45" height="45" src="https://avatars.githubusercontent.com/u/8540141?v=4" alt="Avatar de CharGrnmn" />
+  </a>
+
+  <a href="https://github.com/Iqbolshoh" title="Iqbolshoh">
+    <img width="45" height="45" src="https://avatars.githubusercontent.com/u/148738947?v=4" alt="Avatar de Iqbolshoh" />
   </a>
 
   <a href="https://github.com/Stremio" title="Stremio">
