@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La injusticia tiene buena memoria."*
+> *"El hombre está condenado a ser libre."*
 >
-> **— Eduardo Galeano**
+> **— Jean-Paul Sartre**
 
 </div>
 
