@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"Los límites de mi lenguaje son los límites de mi mundo."*
+> *"El éxito es ir de fracaso a fracaso sin perder el entusiasmo."*
 >
-> **— Ludwig Wittgenstein**
+> **— Winston Churchill**
 
 </div>
 
