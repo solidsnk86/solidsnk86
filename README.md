@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"La vida es lo que sucede cuando tienes otros planes."*
+> *"No se puede pisar dos veces el mismo río."*
 >
-> **— John Lennon**
+> **— Heráclito**
 
 </div>
 
