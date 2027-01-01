@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"El éxito es ir de fracaso a fracaso sin perder el entusiasmo."*
+> *"La vida es lo que sucede cuando tienes otros planes."*
 >
-> **— Winston Churchill**
+> **— John Lennon**
 
 </div>
 
