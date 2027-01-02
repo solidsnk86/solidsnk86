@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"No se puede pisar dos veces el mismo río."*
+> *"Quien abre una puerta de una escuela, cierra una de una prisión."*
 >
-> **— Heráclito**
+> **— Victor Hugo**
 
 </div>
 
