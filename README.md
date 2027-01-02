@@ -27,9 +27,9 @@ Técnico Universitario en Programación graduado de la Universidad Tecnológica 
 
 <div align="left">
 
-> *"Quien abre una puerta de una escuela, cierra una de una prisión."*
+> *"El éxito es la suma de pequeños esfuerzos repetidos día tras día."*
 >
-> **— Victor Hugo**
+> **— Robert Collier**
 
 </div>
 
